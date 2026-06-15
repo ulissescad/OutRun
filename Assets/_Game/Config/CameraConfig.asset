@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08dd540206a87b948a53158b068c5b6a, type: 3}
+  m_Name: CameraConfig
+  m_EditorClassIdentifier: 
+  cameraOffset: {x: 0, y: 4, z: -4}
+  cameraSmoothPos: 15
+  cameraSmoothRot: 4
+  speedPullBack: 2
+  lookAtHeight: 2.5
+  speedFov: 1
+  fovBase: 60
+  fovTop: 85
+  fovLerpSpeed: 4
+  motionBlurIntensity: 0.5
+  screenShakeAmount: 0.3

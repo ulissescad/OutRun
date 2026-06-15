@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 984c13498c0295a45805748a8434741b
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 17254
+  packageName: Cartoon Town and Farm
+  packageVersion: 1.2
+  assetPath: Assets/Cartoon Town and Farm/Tools/Birds Swarm/Swarm.cs
+  uploadId: 227528

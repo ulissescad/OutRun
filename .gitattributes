@@ -1,0 +1,35 @@
+# Normalize line endings
+* text=auto
+
+# Unity text-serialized assets — treat as text so diffs/merges work
+*.cs        text diff=csharp
+*.shader    text
+*.cginc     text
+*.hlsl      text
+*.uxml      text
+*.uss       text
+*.json      text
+*.md        text
+
+# Unity YAML assets
+*.meta              text
+*.unity             text
+*.asset             text
+*.prefab            text
+*.mat               text
+*.anim              text
+*.controller        text
+*.physicMaterial    text
+*.physicsMaterial2D text
+
+# Binary assets — never diff/merge (migrar para Git LFS quando entrarem texturas/áudio)
+*.png   binary
+*.jpg   binary
+*.psd   binary
+*.tga   binary
+*.fbx   binary
+*.wav   binary
+*.mp3   binary
+*.ogg   binary
+*.ttf   binary
+*.otf   binary

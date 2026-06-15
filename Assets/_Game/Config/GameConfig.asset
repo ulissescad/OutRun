@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4c3deb41d8936448bebaa2e05f18650, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: 
+  maxSpeed: 66.6
+  acceleration: 14
+  brakeForce: 30
+  minSpeedWhileBraking: 8
+  simulateGears: 1
+  gearCount: 5
+  shiftDuration: 0.18
+  gearTorqueLow: 1.3
+  gearTorqueHigh: 0.45
+  gearSpacing: 0.85
+  fovBase: 60
+  fovTop: 85
+  fovLerpSpeed: 4
+  motionBlurIntensity: 0.5
+  screenShakeAmount: 0.15
+  turnSpeedLow: 95
+  turnSpeedHigh: 55
+  baseGrip: 9
+  groundProbeHeight: 3
+  groundRayLength: 1.4
+  gravityForce: 25
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  groundAlignSpeed: 10
+  rideHeight: 0
+  launchBoostPerfect: 22
+  launchBoostGood: 11
+  launchOscillationBase: 1.2
+  launchOscillationMax: 2.8
+  launchGoodZone: 0.55
+  launchPerfectZone: 0.8
+  bodyRollAmount: 10
+  bodyDriftYaw: 12
+  bodyPitchAmount: 4
+  bodyBounceAmount: 0.05
+  bodyBounceSpeed: 14
+  bodyLerpSpeed: 10
+  driftMinSpeed: 14
+  driftChainWindow: 0.35
+  driftGripMultiplier: 0.4
+  driftTurnMultiplier: 1.35
+  maxDriftAngle: 42
+  driftSteerThreshold: 0.15
+  driftChargeTime: 1.8
+  driftBoostSpeed: 16
+  driftBoostDecay: 14

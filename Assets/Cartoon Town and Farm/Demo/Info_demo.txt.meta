@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 682848ed23ffb87449fe362b471684df
+timeCreated: 1517475977
+licenseType: Store
+TextScriptImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 17254
+  packageName: Cartoon Town and Farm
+  packageVersion: 1.2
+  assetPath: Assets/Cartoon Town and Farm/Demo/Info_demo.txt
+  uploadId: 227528

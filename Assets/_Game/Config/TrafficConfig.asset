@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4654e9ac5904ee49a9590d8cf63644c, type: 3}
+  m_Name: TrafficConfig
+  m_EditorClassIdentifier: 
+  carCount: 64
+  startClearance: 70
+  lanes:
+  - offset: -6
+    dir: -1
+  - offset: -2
+    dir: -1
+  - offset: 2
+    dir: 1
+  - offset: 6
+    dir: 1
+  cruiseCompact: 36
+  cruiseMedium: 30
+  cruiseLarge: 24
+  safeGap: 16
+  brakeDecel: 28
+  accel: 10
+  hitPush: 1.2
+  hitScrub: 0.55
+  hitSpeedFloor: 8

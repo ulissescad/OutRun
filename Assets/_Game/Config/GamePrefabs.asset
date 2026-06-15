@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08100f73387654942923f389e05ad884, type: 3}
+  m_Name: GamePrefabs
+  m_EditorClassIdentifier: 
+  playerCar: {fileID: 3758150512882438863, guid: f50e0368333e58f4b8318d723c2e0196, type: 3}
+  rivalCar: {fileID: 8169719325013239480, guid: 4a284ba03e428e14fb5169de7da4e54c, type: 3}
+  trafficCompact: {fileID: 330312455039791873, guid: 325439905187abd40afb69e2654886f8, type: 3}
+  trafficMedium: {fileID: 3750744388061759794, guid: b6aae3648b4f5b141943c6dca036da93, type: 3}
+  trafficLarge: {fileID: 3249456324913559480, guid: cabaa1f25c194f940bfd0269b2abb5a2, type: 3}
+  checkpointGate: {fileID: 6346815335539500899, guid: e4fe0d54796ee804d869a156e7480ab3, type: 3}
+  finishGate: {fileID: 1002390197564849731, guid: c218babd14050e0438dca9d9a0da6a1b, type: 3}
+  propPost: {fileID: 6027596963722975862, guid: 56458fb42e65b3b42b1d4a19433561f9, type: 3}
+  propTree: {fileID: 1183402284079795966, guid: 7d724a9e49341954ca6718e00dbe1af0, type: 3}
+  propBin: {fileID: 2825935970928702866, guid: 204005eba31197342bcb93090e232a20, type: 3}
+  propBusStop: {fileID: 771361061393377060, guid: f422a5c5547a2214c823d06326fe1b94, type: 3}
+  trafficConfig: {fileID: 11400000, guid: acc373edb3eb7e744a0db090c58b0c25, type: 2}
+  propScatterConfig: {fileID: 11400000, guid: 434ed06a9344cc8428c154dff698dfd1, type: 2}
+  roadConfig: {fileID: 11400000, guid: 90651d72d6b718148b7013b03c2361bf, type: 2}
+  raceConfig: {fileID: 11400000, guid: df664807cc508464b8252e0a2a73f020, type: 2}
+  cameraConfig: {fileID: 11400000, guid: fa630254d1f9c28409ad950eaa9d2a92, type: 2}
